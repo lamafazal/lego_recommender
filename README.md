@@ -20,7 +20,19 @@ This is my first machine learning project. It covers image embeddings, classific
 - FAISS (similarity search baseline)
 - Streamlit (swipe interface)
 - Rebrickable dataset and API
-
+lego-visual-recommender/
+├── app.py                    # Streamlit swipe interface
+├── requirements.txt          # Python dependencies
+├── README.md
+├── .gitignore
+├── data/                     # Rebrickable metadata and set images (not uploaded)
+├── embeddings/               # Saved CLIP embeddings (not uploaded)
+└── src/
+    ├── collect_data.py       # Downloads set metadata and images
+    ├── extract_features.py   # Generates CLIP embeddings for each image
+    ├── train_model.py        # Trains the logistic regression on your ratings
+    ├── baseline_faiss.py     # FAISS similarity baseline
+    └── evaluate.py           # Computes Precision@5
 
 ## Evaluation
 
